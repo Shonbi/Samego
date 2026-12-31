@@ -1,0 +1,20 @@
+# Dependencies
+/node_modules
+
+# Next.js build & static export
+/.next/
+/out/
+/build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local environment files
+.env*.local
+.env
+
+# Legacy local database & logs (kept locally as backup, never push to GitHub)
+/data/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
